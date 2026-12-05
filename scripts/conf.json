@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "toolNames": ["bash", "shell"],
+  "defaultTimeoutMs": 30000,
+  "maxTimeoutMs": 600000,
+  "peerGraceMs": 600,
+  "claimWindowMs": 15000,
+  "pollMs": 40,
+  "rescanMax": 4,
+  "rescanDelayMs": 200,
+  "maxArmedJobs": 32,
+  "shellExes": ["powershell.exe", "pwsh.exe", "cmd.exe", "bash.exe", "sh.exe", "zsh.exe"]
+}

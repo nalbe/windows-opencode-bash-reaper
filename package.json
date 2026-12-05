@@ -1,0 +1,32 @@
+{
+  "name": "windows-opencode-bash-reaper",
+  "version": "0.1.0",
+  "description": "Ends a stuck OpenCode shell call for good: keeps the tool's own timeout and kills whatever still holds the call's stdout/stderr pipe after the tool killed its shell (Windows launcher-escapee case: cmd /c start /b, gradlew -> java daemon).",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "shell",
+    "bash",
+    "timeout",
+    "windows",
+    "pipe",
+    "safety"
+  ],
+  "main": "index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "lib",
+    "scripts"
+  ],
+  "scripts": {
+    "deploy": "powershell -NoProfile -ExecutionPolicy Bypass -File install.ps1",
+    "undeploy": "powershell -NoProfile -ExecutionPolicy Bypass -File uninstall.ps1",
+    "test": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-loop.ps1"
+  }
+}
